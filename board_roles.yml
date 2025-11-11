@@ -1,0 +1,24 @@
+# board_roles.yml
+sequence: [Strategist, Operator, PeerSpar, Outsider, ReverseMentor]
+roles:
+  Strategist:
+    enabled: true
+    weight: 1.0
+  Operator:
+    enabled: true
+    weight: 1.0
+  PeerSpar:
+    enabled: true
+    weight: 0.9
+  Outsider:
+    enabled: true
+    weight: 0.8
+  ReverseMentor:
+    enabled: true
+    weight: 0.8
+synthesis:
+  enabled: true
+  style: "crisp_actions"
+logging:
+  transcript: true
+  vector_memory: true

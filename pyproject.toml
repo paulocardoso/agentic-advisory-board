@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "ai-advisory-board"
+version = "0.1.0"
+description = "Agentic AI Personal Board of Advisors aligned to CTO Academy roles"
+readme = "README.md"
+authors = [{ name = "Your Name" }]
+requires-python = ">=3.10"
+dependencies = []
+
+
+[tool.setuptools]
+packages = ["ai_board"]
+package-dir = {"ai_board" = "src/ai_board"}

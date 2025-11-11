@@ -1,0 +1,18 @@
+.vectorstore/
+# Ignore Python cache files
+__pycache__/
+*.pyc
+# Ignore environment files
+.env
+.venv/
+venv/
+# Ignore IDE specific files
+.vscode/
+.idea/
+# Ignore log files
+logs/
+*.log
+# Ignore data files
+data/*.db
+# Ignore build files
+build/  
